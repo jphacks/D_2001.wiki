@@ -1,3 +1,13 @@
+# [開発ツール](https://github.com/jphacks/D_2001/wiki/%E9%96%8B%E7%99%BA%E3%83%84%E3%83%BC%E3%83%AB)
+今回のプロジェクトで使用するツールの使用用途
+- GitHub
+  - Wiki
+  - Projects
+  - Issues
+- Discord・Zoom
+- Slack
+- Miro 
+
 # [フレームワーク](https://github.com/jphacks/D_2001/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
 使用するフレームワークの詳細
 
