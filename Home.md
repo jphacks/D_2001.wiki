@@ -6,3 +6,6 @@ Vueの命名規則について
 
 # [環境構築](https://github.com/jphacks/D_2001/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
 導入で困ったときはここを見よう！
+
+# [ふりかえり](https://github.com/jphacks/D_2001/wiki/%E3%81%B5%E3%82%8A%E3%81%8B%E3%81%88%E3%82%8A(KPT))
+ふりかえりの記録。ふりかえりisダイジ
