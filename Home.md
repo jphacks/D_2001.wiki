@@ -1,3 +1,6 @@
+# [Cammel](https://github.com/jphacks/D_2001/wiki/Cammel)
+今回のプロジェクトにおけるメンバーの役割と決め事
+
 # [開発ツール](https://github.com/jphacks/D_2001/wiki/%E9%96%8B%E7%99%BA%E3%83%84%E3%83%BC%E3%83%AB)
 今回のプロジェクトで使用するツールの使用用途
 - GitHub
