@@ -17,4 +17,5 @@ Vueの命名規則について
 導入で困ったときはここを見よう！
 
 # [DailyScrum記録](https://github.com/jphacks/D_2001/wiki/DailyScrum%E8%A8%98%E9%8C%B2)
-ふりかえりの記録。ふりかえりisダイジ
+毎日のDailyScrumの記録。
+DailyScrumが1DaySprintの区切り
