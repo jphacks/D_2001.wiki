@@ -19,3 +19,9 @@ Vueの命名規則について
 # [DailyScrum記録](https://github.com/jphacks/D_2001/wiki/DailyScrum%E8%A8%98%E9%8C%B2)
 毎日のDailyScrumの記録。
 DailyScrumが1DaySprintの区切り
+
+---
+### ドキュメントバッジ
+![](https://img.shields.io/badge/TeamDoc-GitHubWiki-yellow)
+
+[Shields.io](https://shields.io/)で生成したオリジナルバッジ
