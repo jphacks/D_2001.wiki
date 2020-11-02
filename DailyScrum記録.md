@@ -1,3 +1,5 @@
+# ここでの1Sprintは1Day
+
 # KickOffDay(10/31)
 ## 参加者
 - tyanio
@@ -16,7 +18,7 @@ Daigo
 
 [try] xd使うのうまくなりたい
 
-# Day1(11/1)
+# Sprint1
 ## 参加者
 - tyanio
 - yamakatsu
@@ -41,14 +43,16 @@ Daigo
 [困りごと]DailyScrumの時間帯がちょっと自分的には厳しいかなぁ、、
 
 
-# Day2(11/2)
+# Sprint2
 
-# Day3(11/3)
+<img width="500" alt="スクリーンショット 2020-11-03 0 36 53" src="https://user-images.githubusercontent.com/40158101/97887053-b711c280-1d6c-11eb-8bf4-a9e6905db092.png">
 
-# Day4(11/4)
+# Sprint3
 
-# Day5(11/5)
+# Sprint4
 
-# Day6(11/6)
+# Sprint5
+
+# Sprint6
 
 # PitchDay(11/7)
