@@ -10,7 +10,7 @@
 <img width="285" src="https://user-images.githubusercontent.com/40158101/97804709-fa98fd80-1c94-11eb-8812-90fb4abc58a7.png"/>
 
 ## hiromu
-**ProductTeam**: 競合調査、モック作成
+**ProductTeam**: UXリサーチャー
 
 <img width="285" src="https://user-images.githubusercontent.com/40158101/97804847-b9551d80-1c95-11eb-9a31-a7b888a24422.png"/>
 
