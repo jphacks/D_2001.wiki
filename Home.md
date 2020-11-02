@@ -7,6 +7,7 @@
   - Wiki
   - Projects
   - Issues
+- CircleCI
 - Discord・Zoom
 - Slack
 - Miro 
