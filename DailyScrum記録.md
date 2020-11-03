@@ -49,6 +49,8 @@ Daigo
 
 # Sprint3
 
+<img width="500" alt="スクリーンショット 2020-11-03 23 13 07" src="https://user-images.githubusercontent.com/40158101/98009384-ceb67d00-1e38-11eb-9158-cee22f6d880b.png">
+
 # Sprint4
 
 # Sprint5
