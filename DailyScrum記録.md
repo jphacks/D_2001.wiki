@@ -53,7 +53,13 @@ Daigo
 
 # Sprint4
 
+<img width="500" alt="スクリーンショット 2020-11-05 20 52 17" src="https://user-images.githubusercontent.com/40158101/98237904-f0367680-1fa8-11eb-98d0-eb371262a260.png">
+
 # Sprint5
+
+<img width="500" alt="スクリーンショット 2020-11-05 20 52 49" src="https://user-images.githubusercontent.com/40158101/98237938-ffb5bf80-1fa8-11eb-8b1b-de77f9a5a336.png">
+
+`@Takeda` 共有事項や困り事等あればここに記録をお願いします🙇‍♂️
 
 # Sprint6
 
